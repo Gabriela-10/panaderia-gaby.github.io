@@ -1,0 +1,347 @@
+/* ========== VARIABLES ========== */
+:root {
+  --cafe-oscuro: #5a3328;
+  --cafe-medio: #8a5a44;
+  --beige: #c9a98a;
+  --crema: #f3ece4;
+  --fuente: "Playfair Display", Georgia, serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--fuente);
+  color: var(--cafe-oscuro);
+  background: var(--crema);
+  margin: 0 auto;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  
+}
+
+/* ========== FONDO ========== */
+.fondo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .35;
+}
+.fondo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+/* desvanecido hacia crema abajo */
+.fondo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 80%, var(--crema) 50%);
+}
+
+/* ========== HEADER ========== */
+.header {
+  position: sticky;
+  top: 8px;
+  z-index: 10;
+  margin: 8px 6px 0;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(#a9806a, #8a5a44);
+  border-radius: 12px;
+
+  
+}
+.header__marca { display: flex; align-items: center; gap: 10px; }
+.header__logo-texto { height: 34px; }
+
+.header__nav { display: flex; align-items: center; gap: 14px; }
+.header__enlace {
+  color: #4a1f1f;
+  text-decoration: none;
+  font-size: .8rem;
+}
+
+.boton {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 999px;
+  font-family: var(--fuente);
+}
+.boton--header {
+  background: var(--cafe-oscuro);
+  color: #fff;
+  padding: 6px 14px;
+  font-size: .8rem;
+}
+
+/* ========== HERO ========== */
+.hero {
+  position: relative;
+  padding: 40px 28px 20px;
+  text-align: center;
+}
+.hero__logo { width: 190px; max-width: 60%; }
+.hero__texto {
+  margin: 12px auto 0;
+  max-width: 270px;
+  font-size: .85rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.hero__gato {
+  position: absolute;
+  right: 18px;
+  bottom: -70px;
+  width: 60px;
+}
+
+/* ========== PRODUCTOS ========== */
+/* ========== PRODUCTOS ========== */
+.productos {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 40px 0 80px;
+  overflow: hidden;            /* evita que los rombos generen scroll horizontal */
+}
+
+.producto {
+  position: relative;
+  width: min(300px, 82vw);
+  aspect-ratio: 1;
+  margin-bottom: -40px;        /* los rombos encajan entre sí */
+}
+.producto--izquierda { align-self: flex-start; margin-left: 0; }
+.producto--derecha   { align-self: flex-end;   margin-right: 0; }
+
+/* El rombo = cuadrado girado 45°, reducido para que su diagonal quepa */
+.producto__rombo {
+  position: absolute;
+  inset: 15%;                  /* 70% del lado; diagonal ≈ 99% del contenedor */
+  transform: rotate(45deg);
+  border-radius: 8px;
+}
+.producto--claro  .producto__rombo { background: var(--beige); }
+.producto--oscuro .producto__rombo { background: var(--cafe-oscuro); }
+
+/* Contenido centrado vertical y horizontalmente */
+.producto__contenido {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;     /* antes estaba pegado arriba */
+  padding: 0 22%;
+  text-align: center;
+}
+
+.producto__imagen {
+  width: 30%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid var(--cafe-oscuro);
+}
+.producto--oscuro .producto__imagen { border-color: #3b2018; }
+
+.producto__titulo {
+  margin-top: 6px;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.producto__texto {
+  margin-top: 4px;
+  font-size: .72rem;
+  line-height: 1.25;
+}
+.producto--oscuro .producto__titulo { color: var(--crema); }
+.producto--oscuro .producto__texto { color: var(--crema); }
+/* ========== SECCIONES VACÍAS ========== */
+.seccion { min-height: 6px; }
+
+/* ========== ESCRITORIO (opcional) ========== */
+
+
+
+/*--------pedidos y historia---------*/
+
+.contenido {
+    width: calc(100% - 20px);
+    max-width: 700px;
+    margin: 12px auto 0;
+    padding: 24px 14px 40px;
+    background-color: var(--beige);
+    background-image: url("../assets/fondito.jpg"); 
+    background-size: cover;
+    background-position: center;
+    border-radius: 24px 24px 0 0;
+    /*---pa q sea transparentoso---*/
+    background-color: var(--beige);
+    background-image:
+        linear-gradient(rgba(227, 211, 187, 0.847), rgba(227, 211, 187, 0.742)),
+        url("../assets/fondito.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.titulo {
+    margin-bottom: 28px;
+}
+
+.titulo h2 {
+    font-family: var(--fuente);
+    font-weight: 500;
+
+}
+
+.contactos h5 {
+    font-family: 'Eagle Lake', cursive;
+    font-weight: 400;
+    color: black;
+}
+
+.contactos p {
+    font-family: 'Javanese Text', serif;
+    line-height: 1.5;
+    font-size: .95rem;
+    margin-bottom: 18px;
+}
+
+.contactos1 {
+    margin-left: 16px;
+
+}
+
+.contactos1 h5 {
+    font-family: 'Domine', serif;
+}
+
+footer{
+  position: sticky;
+  top: 8px;
+  z-index: 10;
+  margin: 8px 6px 0;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: linear-gradient(#905a42, #ae8169);
+
+}
+
+footer img {
+  height: 34px;
+}
+
+
+/* ========== ESCRITORIO ========== */
+@media (min-width: 900px) {
+
+  /* Header: más ancho, centrado y con letra más grande */
+  .header {
+    max-width: 1100px;
+    margin: 14px auto 0;
+    padding: 12px 28px;
+  }
+  .header__logo { height: 52px; }
+  .header__logo-texto { height: 40px; }
+  .header__nav { gap: 28px; }
+  .header__enlace { font-size: 1rem; }
+  .boton--header { padding: 8px 22px; font-size: 1rem; }
+
+  /* Hero */
+  .hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 28px 30px;
+  }
+  .hero__logo { width: 240px; }
+  .hero__texto {
+    max-width: 560px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  .hero__gato { right: 8%; bottom: -40px; width: 90px; }
+
+  /* Productos: los 3 rombos en fila */
+  .productos {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0 100px;
+  }
+  .producto,
+  .producto--izquierda,
+  .producto--derecha {
+    align-self: auto;
+    width: 340px;
+    margin: 0 -25px;           /* se acercan un poco entre sí */
+  }
+  .producto--oscuro { transform: translateY(50px); }  /* el del centro más abajo, en zigzag */
+  .producto__titulo { font-size: 1rem; }
+  .producto__texto { font-size: .8rem; }
+
+  /* Pedidos e historia: tarjeta más ancha */
+  .contenido {
+    max-width: 900px;
+    padding: 40px 48px 60px;
+  }
+  .contactos p { font-size: 1.05rem; }
+  .contactos1 { margin-left: 60px; }
+
+  /* Footer */
+  footer { text-align: center; padding: 20px 0; }
+  footer img { height: 50px; }
+}
+/*------------------------------------------------------------------------*/
+
+/*javascript mujajsaajkajsdk*/
+/* 1. Header al hacer scroll */
+.header--scroll {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 3. Animación de productos */
+.producto {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.producto--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 4. Botón volver arriba */
+#volver-arriba {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+#volver-arriba.visible {
+  opacity: 1;
+  pointer-events: auto;
+}

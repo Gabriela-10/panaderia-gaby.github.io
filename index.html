@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaby Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dr+Sugiyama&family=EB+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dr+Sugiyama&family=Eagle+Lake&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Dr+Sugiyama&family=Eagle+Lake&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<script src="scripts/main.js"></script>
+<body id="inicio">
+
+  <!-- ================= FONDO ================= -->
+  <div class="fondo" id="fondo">
+    <img src="assets/image10.png" alt="fondo_p">
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__marca">
+      <img class="header__logo-texto" id="logo-texto" src="assets/logotipo.png" alt="Gaby Bakery">
+    </div>
+
+    <nav class="header__nav" id="menu">
+      <a class="header__enlace" href="#Historia">Historia</a>
+      <a class="header__enlace" href="#productos">Productos</a>
+      <a class="boton boton--header" id="boton-pide" href="#pedido">pide aquí</a>
+    </nav>
+  </header>
+
+  <main class="principal" id="principal">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <img class="hero__logo" id="logo-grande" src="assets/logo.png" alt="Gaby Bakery">
+
+      <p class="hero__texto" id="descripcion">
+        En nuestra panadería elaboramos productos frescos y deliciosos con
+        ingredientes de calidad y mucho cariño. Puedes encontrar panes recién
+        horneados, pasteles, postres y diferentes opciones para disfrutar en
+        cualquier momento del día.
+      </p>
+
+      <img class="hero__gato" id="gato-pan" src="assets/Pan gato de acuarela kawaii.png" alt="Gato pan">
+    </section>
+
+    <!-- ================= PRODUCTOS (rombos) ================= -->
+    <section class="productos" id="productos">
+
+      <!-- Producto 1: Churros -->
+      <article class="producto producto--claro producto--izquierda" id="producto-churros">
+        <div class="producto__rombo"></div>
+        <div class="producto__contenido">
+          <img class="producto__imagen" id="imagen-churros" src="assets/churro.png" alt="Churros">
+          <h2 class="producto__titulo">Churros</h2>
+          <p class="producto__texto">Texto para lo que quieras ampliar sobre el punto principal.</p>
+        </div>
+      </article>
+
+      <!-- Producto 2: Pan Ocañero -->
+      <article class="producto producto--oscuro producto--derecha" id="producto-ocanero">
+        <div class="producto__rombo"></div>
+        <div class="producto__contenido">
+          <img class="producto__imagen" id="imagen-ocanero" src="assets/blanco.png" alt="Pan Ocañero">
+          <h2 class="producto__titulo">Pan Ocañero</h2>
+          <p class="producto__texto">Texto para lo que quieras agregar al subtítulo.</p>
+        </div>
+      </article>
+
+      <!-- Producto 3: Tostadas -->
+      <article class="producto producto--claro producto--izquierda" id="producto-tostadas">
+        <div class="producto__rombo"></div>
+        <div class="producto__contenido">
+          <img class="producto__imagen" id="imagen-tostadas" src="assets/tostas.jpeg" alt="Tostadas">
+          <h2 class="producto__titulo">Tostadas</h2>
+          <p class="producto__texto">Texto para algo más que quieras compartir.</p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Secciones que enlaza el menú (puedes llenarlas después) -->
+    <section class="seccion" id="distribuidor"></section>
+    <section class="seccion" id="pedido"></section>
+
+  </main>
+
+  <main class="contenido">
+    <section class="titulo">
+        <h2>Formas de pedido</h2>
+        <div class="contactos">
+            <h5>Contáctanos por whatsapp</h5>
+            <p>Para realizar tu pedido al por mayor puedes contactarnos por medio de nuestros 
+                números de Whatsapp los cuales son:</p>
+            <div class="contactos1">
+                <h5>317 4682477</h5>
+                <p>El cual te respondemos por llamada y mensaje</p>
+                <h5>315 8242296</h5>
+                <p>en el que te respondemos por mensaje únicamente.</p>
+            </div>
+        </div>
+        <div class="contactos">
+            <h5>¿Quieres hacer pedido al por menor?</h5>
+            <p>Lamentamos informar que no manejamos pedidos al por menor ya que nuestra panadería 
+                se centra en la distribución hacia clientes que se encargan de llevar nuestro pan 
+                de alta calidad a otras panaderías abiertas al publico</p>
+        </div>
+    </section>
+    <section class="seccion" id="Historia"></section>
+
+    <section class="titulo">
+        <h2>Conoce nuestra historia</h2>
+      <div class="contactos">
+        <p>Nuestros comienzos fueron en  1998, en el barrio Marabel siendo único propietario Alexander 
+            Vergel junto dos empleados y con mucha mas variedad de pan, durando asi 3 años abierta al 
+            publico vendiendo al por menor con buenas ventas.
+        </p>
+        
+        <p>Luego en el año 2001, junto con los dos propietarios actuales Alexander y Yurley Jácome, se 
+            tuvo que cerro la panadería al publico y se comenzó a vender tienda a tienda, ósea se manejaba 
+            de manera que el pan se producía en nuestro hogar y los propietarios se encargaban de 
+            repartirlos por muchas tiendas de Ocaña, durando con esta modalidad hasta el 2011.
+        </p>
+
+        <p>Posteriormente en el barrio Gustavo Alayon se volvió a abrir al publico dejando atrás la modalidad 
+            de repartir tienda a tienda, La panadería volvió a prosperar de esta manera llegando a trasladarnos 
+            en el 2016 a la Ciudadela deportiva siguiendo esta misma modalidad, hasta que, en el año 2023, las 
+            ventas comenzaron a bajar drásticamente ya que el publico prefería el pan mas económico sin prestar 
+            atención en la calidad, llevándonos a cerrar la panadería al publico definitivamente.
+        </p>
+
+        <p>En la actualidad se maneja esta modalidad con clientes que hacen pedido al por mayor para ellos mismos 
+            trasladar el pan hacia las afueras de Ocaña, teniendo también una variedad mas limitada de pan la cual 
+            se encuentra en nuestra pagina.
+        </p>
+      </div>
+    </section>
+  </main>
+    <footer>
+        <img src="assets/logotipo.png" alt="logotipo">
+    </footer>
+    
+</body>
+</html>
